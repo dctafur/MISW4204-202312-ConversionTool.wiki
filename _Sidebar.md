@@ -1,2 +1,2 @@
 * [Arquitectura de la aplicación](Arquitectura-de-la-aplicación)
-* [Análisis de Capacidad](analisis-capacidad)
+* [Análisis de Capacidad](Análisis-de-Capacidad)
