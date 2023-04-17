@@ -5,7 +5,7 @@
 Instrucciones de uso de la colección:
 - Seleccione el ambiente **File Conversion Prod**
 - Cree un usuario haciendo uso del endpoint **Creación de nuevo usuario**
-- Para usar cualquiera de los endpoint del directorio tasks es necesario hacer un llamado al endpoint llamado **Login de usuario** de la carpeta **Auth**, esto asignará el token a la variable de ambiente usada.
+- Para usar cualquiera de los endpoint del directorio **tasks** es necesario hacer un llamado al endpoint llamado **Login de usuario** de la carpeta **Auth**, esto asignará el token a la variable de ambiente usada.
 
 ### Modelo de despliegue
 
