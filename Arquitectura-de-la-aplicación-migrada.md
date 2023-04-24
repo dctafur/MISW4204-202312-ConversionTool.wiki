@@ -1,4 +1,4 @@
-### Arquitectura de la aplicación
+### Arquitectura de la aplicación migrada
 
 #### Modelo de dominio
 
