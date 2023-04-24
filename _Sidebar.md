@@ -5,4 +5,4 @@
 * [Video Sustentación](Sustentación)
 ----------
 ### Entrega 2
-* [Arquitectura de la aplicación](Arquitectura-de-la-aplicación-migrada)
+* [Arquitectura de la aplicación migrada](Arquitectura-de-la-aplicación-migrada)
