@@ -1,4 +1,4 @@
-### Reglas de trabajo
+### Arquitectura de la aplicación
 
 #### Modelo de dominio
 
