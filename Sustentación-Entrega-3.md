@@ -1,3 +1,3 @@
 ### Sustentación
 
-[Enlace video](https://uniandes-my.sharepoint.com/:v:/g/personal/ie_rodriguez_uniandes_edu_co/EfE_COqdt1tLtsycrHYugw4Bxhy400AYxHr3YMCRE0a2Sw?e=tMFz1S)
+[Enlace video](https://uniandes-my.sharepoint.com/:v:/g/personal/da_buitragoc1_uniandes_edu_co/ERZS0xdoLIdHtbrxS2XPxzsBywVIYXGMzhfIdXWTdP_cNQ?e=8XDVh9)
