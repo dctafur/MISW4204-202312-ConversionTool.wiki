@@ -11,5 +11,6 @@
 ----------
 ### Entrega 3
 * [Arquitectura y Consideraciones](Documento-de-la-arquitectura-y-consideraciones)
+* [Analisis de pruebas y Resultados](Analisis-de-pruebas-y-resultados)
 * [Video Sustentación](Sustentación-Entrega-3)
 * [Caso Moodle en GCP](Caso-Moodle---GCP)
