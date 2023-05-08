@@ -10,5 +10,5 @@
 * [Caso Farmacia en Finlandia](Caso-Farmacia-Finlandia)
 ----------
 ### Entrega 3
-* [Arquitectura de la aplicación migrada](Arquitectura-de-la-aplicación-migrada-3)
+* [Documento de la arquitectura y consideraciones](Documento-de-la-arquitectura-y-consideraciones)
 * [Video Sustentación](Sustentación-Entrega-3)
