@@ -16,6 +16,6 @@
 
 * **Selección de tipo de instancia:** Es importante seleccionar el tipo de instancia de máquina virtual que mejor se adapte a las necesidades de la aplicación. Por ejemplo, según los requisitos de la aplicación se escogieron máquinas virtuales de la `serie N1` y del tipo `F1 micro`.
 
-* **Zonas y regiones:** Es importante elegir la región y la zona correctas para alojar las instancias de máquinas virtuales. Esto puede afectar el rendimiento de la aplicación y la latencia para los usuarios finales. Es por eso que se utiliza una region lo mas cercano posible a los usuarios finales.
+* **Zonas y regiones:** Es importante elegir la región y la zona correctas para alojar las instancias de máquinas virtuales. Esto puede afectar el rendimiento de la aplicación y la latencia para los usuarios finales. Es por eso que se utiliza una región lo más cercano posible a los usuarios finales.
 
 * **Monitoreo y automatización:** Es necesario monitorear el rendimiento de la aplicación y las instancias de máquinas virtuales para garantizar que se estén utilizando de manera eficiente y se cumplan los requisitos de rendimiento. Además, se pueden utilizar herramientas de automatización para escalar automáticamente la infraestructura en función de las demandas del tráfico.
