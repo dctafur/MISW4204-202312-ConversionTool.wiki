@@ -14,7 +14,7 @@
 
 * **Escalabilidad automática:** Cloud Run ofrece una capacidad de escalamiento automático según la demanda de tráfico. Fue necesario garantizar que la aplicación sea compatible con la escalabilidad horizontal, es decir, que pueda manejar múltiples instancias en ejecución simultáneamente. También, dado que las instancias pueden detenerse automáticamente cuando no hay tráfico, la aplicación puede manejar estas interrupciones.
 
-* **Tiempo de inicio:** Al utilizar Cloud Run, la aplicación se inicia en cada solicitud. Esto puede tener un impacto en el tiempo de respuesta inicial de la aplicación, especialmente si tiene dependencias pesadas o necesita tiempo para inicializarse. Es por esto que la aplicación fue optimizada para reducir el tiempo de inicio tanto como sea posible.
+* **Tiempo de inicio:** Al utilizar Cloud Run, la aplicación se inicia en cada solicitud. Esto puede tener un impacto en el tiempo de respuesta inicial de la aplicación, especialmente si se tienen dependencias pesadas o necesita tiempo para inicializarse. Es por esto que la aplicación fue optimizada para reducir el tiempo de inicio tanto como sea posible.
 
 * **Límites y cuotas:** Google Cloud Run tiene límites y cuotas en varios recursos, como la cantidad máxima de solicitudes concurrentes, el tiempo máximo de ejecución y la cantidad de memoria asignada a cada instancia.
 
