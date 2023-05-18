@@ -19,3 +19,6 @@
 * [Video Sustentación](Sustentación-Entrega-4)
 * [Arquitectura y Consideraciones](Arquitectura-y-consideraciones-Entrega-4)
 * [Caso Moodle Alta disponibilidad en GCP](Caso-Moodle-disponibilidad---GCP)
+----------
+### Entrega 5
+* [Arquitectura y Consideraciones](Arquitectura-y-consideraciones-Entrega-5)
