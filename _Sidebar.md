@@ -24,3 +24,4 @@
 * [Video Sustentación](Sustentación-Entrega-5)
 * [Arquitectura y Consideraciones](Arquitectura-y-consideraciones-Entrega-5)
 * [Analisis de pruebas y Resultados](Analisis-de-pruebas-y-resultados-5)
+* [Cuadro Comparativo de Soluciones SaaS](Cuadro-Comparativo-de-Soluciones-SaaS)
